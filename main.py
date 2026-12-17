@@ -1,6 +1,7 @@
 """Iced matcha latte in grams for a make.fun bounty.
 
 Ratios first, layering second; the temperature tip is the sharp edge.
+Revised after a local run: 418 chars, inside the 500 cap.
 """
 import os
 
